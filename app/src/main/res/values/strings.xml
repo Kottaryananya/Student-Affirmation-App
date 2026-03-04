@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Affirmation</string>
+    <string name="affirmation1">I learn something new every day.</string>
+    <string name="affirmation2">I am capable of solving difficult problems.</string>
+    <string name="affirmation3">Every mistake helps me improve.</string>
+    <string name="affirmation4">I stay focused on my goals.</string>
+    <string name="affirmation5">Practice makes me stronger.</string>
+    <string name="affirmation6">I believe in my learning journey.</string>
+    <string name="affirmation7">I can master Android development.</string>
+    <string name="affirmation8">Small progress is still progress.</string>
+    <string name="affirmation9">I stay calm during challenges.</string>
+    <string name="affirmation10">I grow through learning.</string>
+</resources>
