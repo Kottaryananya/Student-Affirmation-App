@@ -15,8 +15,12 @@ A beautiful, interactive Android application built with **Jetpack Compose** that
 - **Design System**: Material Design 3
 - **Architecture**: Clean Architecture (Separation of Data, Model, and UI)
 
-## 📸 Screenshots
-*(Add your screenshots here!)*
+## 📸 Demo
+
+
+https://github.com/user-attachments/assets/355dc031-ed2c-4307-baae-91e43a5da799
+
+
 
 ## 📂 Project Structure
 - `data`: Contains the `Datasource` providing the affirmation list.
